@@ -113,7 +113,8 @@ void Camping::display(int from, int to) const {
             std::cout << "Plot ID: " << p->getId()
                       << " | Size: " << p->getSize()
                       << " | Bookings: " << p->getBookings().size()
-                      << "\n";
+                      << "\n";;
+                      
         }
     }
 }

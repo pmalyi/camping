@@ -31,5 +31,5 @@ public:
     void display() const;
 
     // новий варіант виведення: вивести лише ділянки, які вільні в періоді [from,to)
-    void display(int from, int to) const;
+    void display(int from, int to) const; // виводить інформацію про ділянки, які вільні в заданому періоді
 };
